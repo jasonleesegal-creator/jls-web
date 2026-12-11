@@ -24,7 +24,7 @@
 <link rel="preload" as="font" href="assets/fonts/anton.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/images/photos/hero2.webp" type="image/webp">
 <link rel="preconnect" href="https://i.ytimg.com" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261210-client-proof">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261210-proof-first">
 </head>
 <body>
 
@@ -51,31 +51,18 @@
 </header>
 
 <!-- ============================== HERO ============================== -->
-<section class="hero client-led-hero">
+<section class="hero">
   <div class="hero-media">
-    <img src="assets/images/photos/hero2.webp" alt="" fetchpriority="high" decoding="async">
+    <img src="assets/images/photos/hero2.webp" alt="Cinematic JLS Video Agency podcast set with two hosts" fetchpriority="high" decoding="async">
   </div>
-  <div class="container hero-content client-led-content">
-    <div class="client-led-copy">
-      <p class="client-led-kicker">For doctors and wellness founders</p>
-      <h1 class="h-display">YouTube shows built around <em>your expertise.</em></h1>
-      <p class="lede">We handle the topics, scripts, shoots, edits, and thumbnails. Then we bring that same strategy to your podcast, social content, and ads.</p>
-      <div class="hero-actions">
-        <a href="#case-studies" class="btn btn-primary">See Our Work</a>
-        <a href="free-marketing-audit.html" class="btn btn-secondary">Get Your Free Marketing Audit</a>
-      </div>
+  <div class="container hero-content">
+    <h1 class="h-display reveal" style="transition-delay:0.1s">Content With The<br>Soul Of <span class="is-italic" style="color:#F2C14E">Cinema</span></h1>
+    <svg class="hero-rule reveal" viewBox="0 0 120 10" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path pathLength="1" d="M0 7 C20 2 40 9 60 5 C80 1 100 8 120 5" stroke="rgba(255,255,255,0.65)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+    <p class="lede reveal" style="transition-delay:0.5s">We build a show that turns your expertise into clients, partnerships, and authority, without you becoming an influencer or guessing what to post. You show up.<br class="mobile-break"> We run the studio.</p>
+    <div class="hero-actions reveal" style="transition-delay:0.65s">
+      <a href="free-marketing-audit.html" class="btn btn-primary">Get Your Free Marketing Audit</a>
+      <a href="#case-studies" class="btn btn-secondary">See Our Work</a>
     </div>
-    <figure class="hero-proof">
-      <div class="hero-proof-head">
-        <span>Featured client</span>
-        <strong>Dr. G Reviews Products</strong>
-      </div>
-      <div class="hero-proof-labels"><span>Earlier upload</span><span>Later upload</span></div>
-      <div class="hero-proof-image">
-        <img src="4.webp" alt="Earlier Dr. G upload: Superfoods or Dangerous, 562 views. Later upload: I Tested Cacao Powder, 117,000 views at capture." width="684" height="778" decoding="async">
-      </div>
-      <figcaption>From general health topics to product reviews built around a clear viewer question. Selected uploads; views shown at the time of capture.</figcaption>
-    </figure>
   </div>
 </section>
 
@@ -106,29 +93,77 @@
   </div>
 </section>
 
-<!-- ============================== WHAT WE DO ============================== -->
-<section class="poster-section" id="what-we-do">
-  <div class="poster-section-bg" style="background:var(--navy);"></div>
-  <div class="poster-content">
-    <div class="reveal poster-trigger">
-      <h2 class="poster-heading">
-        <span class="poster-line">Great content</span>
-        <span class="poster-line">shouldn't come</span>
-        <span class="poster-line">down to luck.</span>
-        <span class="poster-line">Post. Hope. Repeat.</span>
-        <span class="poster-line">There has to be</span>
-        <span class="poster-line">a better way.</span>
-      </h2>
+<!-- ============================== SELECTED RESULTS ============================== -->
+<section class="jls-results" id="case-studies" aria-labelledby="results-title">
+  <div class="container">
+    <header class="jls-results-intro">
+      <p class="jls-reel-kicker"><span aria-hidden="true"></span> Selected client work</p>
+      <h2 id="results-title">THE WORK.<br><em>THE NUMBERS.</em></h2>
+      <p>For doctors and wellness founders. See what changed on screen, and what audiences did next.</p>
+    </header>
+
+    <article class="jls-proof-feature" aria-labelledby="drg-proof-title">
+      <div class="jls-proof-copy">
+        <p class="jls-reel-kicker">01 / YouTube Strategy &amp; Production</p>
+        <h3 id="drg-proof-title">Dr. G Reviews Products</h3>
+        <p>We took broad wellness topics and built a recurring product-review format around a question people already had: <em>Which one should I buy?</em></p>
+        <details class="jls-proof-notes">
+          <summary>What changed</summary>
+          <p>Each review gives people a specific category, a visible test, and a reason to watch for the verdict. The same format could carry across cacao, collagen, and other topics.</p>
+          <a href="https://www.youtube.com/@DrGReviewsProducts">See the YouTube channel ↗</a>
+        </details>
+      </div>
+      <figure class="jls-proof-figure">
+        <div class="jls-contact">
+          <div class="jls-shot">
+            <span class="jls-shot-label">Earlier upload</span>
+            <div class="jls-shot-frame jls-drg-early"><img src="4.webp" alt="Dr. G thumbnail: Superfoods or Dangerous?" width="684" height="778" decoding="async"></div>
+            <strong>562 <span>views</span></strong>
+          </div>
+          <div class="jls-shot jls-shot-after">
+            <span class="jls-shot-label">Later upload</span>
+            <div class="jls-shot-frame jls-drg-later"><img src="4.webp" alt="Dr. G thumbnail: I Tested Cacao Powder" width="684" height="778" decoding="async"></div>
+            <strong>117K <span>views</span></strong>
+          </div>
+        </div>
+        <figcaption>Two different uploads. View counts shown at capture, not a title or thumbnail A/B test.</figcaption>
+      </figure>
+      <a class="jls-proof-watch" href="https://www.youtube.com/watch?v=xTdDF1_jkVM">
+        <img src="dr g.webp" alt="" width="1200" height="675" decoding="async">
+        <span><strong>Watch Jason break down the Dr. G case</strong><small>Case-study video · YouTube <span aria-hidden="true">↗</span></small></span>
+      </a>
+    </article>
+
+    <div class="jls-receipts" aria-labelledby="jls-receipts-title">
+      <header>
+        <p class="jls-reel-kicker">The uploads behind the results</p>
+        <h3 id="jls-receipts-title">More than one good video.</h3>
+      </header>
+      <ul class="jls-receipt-grid">
+        <li><div class="jls-shot-frame jls-drg-later"><img src="4.webp" alt="Dr. G’s cacao powder test thumbnail" width="684" height="778" decoding="async"></div><div><span>Dr. G Reviews Products</span><strong>117K <small>views</small></strong><p>Cacao powder test</p></div></li>
+        <li><div class="jls-shot-frame jls-drg-later jls-proof-row-two"><img src="4.webp" alt="Dr. G’s collagen powder test thumbnail" width="684" height="778" decoding="async"></div><div><span>Dr. G Reviews Products</span><strong>110K <small>views</small></strong><p>Collagen powder test</p></div></li>
+        <li><div class="jls-shot-frame jls-kelly-later"><img src="5befo.webp" alt="Heal with Kelly thumbnail: You’re Blocking Money Flow" width="900" height="868" decoding="async"></div><div><span>Heal with Kelly</span><strong>59K <small>views</small></strong><p>Blocking money flow</p></div></li>
+        <li><div class="jls-shot-frame jls-kelly-later jls-proof-row-two"><img src="5befo.webp" alt="Heal with Kelly thumbnail: Unhealed Energy Drains Your Power" width="900" height="868" decoding="async"></div><div><span>Heal with Kelly</span><strong>11K <small>views</small></strong><p>Unhealed energy</p></div></li>
+      </ul>
+      <p class="jls-receipt-foot">Selected uploads. View counts shown at capture.</p>
     </div>
-    <div class="cinema-card reveal">
-      <p class="cinema-card-text">Random posts are a gamble: some hit, most don't, and you can't repeat the wins. We fix that by installing one repeatable show, then running it across YouTube, podcasts, social, and paid. You spend a few hours a month. We turn it into content that compounds.</p>
+
+    <div class="jls-proof-more">
+      <article class="jls-proof-secondary" aria-labelledby="emily-proof-title">
+        <p class="jls-reel-kicker">02 / Studio &amp; Podcast Production</p>
+        <h3 id="emily-proof-title">Sex With Emily</h3>
+        <p>A look at the other side of the work: the on-set production behind a recognizable show.</p>
+        <figure class="jls-proof-figure jls-production-still">
+          <img src="assets/images/photos/sexwemily.webp" alt="The Sex With Emily interview set, with Emily and a guest on camera." width="1440" height="797" decoding="async">
+          <figcaption>On set with Sex With Emily.</figcaption>
+        </figure>
+      </article>
     </div>
-    <a href="#services" class="scroll-cue reveal">
-      <p class="discover-heading">Discover What We Can Do For You</p>
-      <span class="scroll-cue-arrow">
-        <svg width="22" height="19" viewBox="0 0 26 22" fill="currentColor"><path d="M13 22 0 6h7.5L13 12.5 18.5 6H26L13 22Z"/><path d="M13 14 2 0h7L13 6.5 18 0h7L13 14Z"/></svg>
-      </span>
-    </a>
+
+    <div class="jls-proof-cta">
+      <a href="#services" class="btn btn-secondary">See how we work ↓</a>
+      <a href="#previous-work" class="jls-proof-text-link">Watch more of our work ↗</a>
+    </div>
   </div>
 </section>
 
@@ -221,130 +256,6 @@
       <p>The highest-converting ads aren't ads. They're viral videos. We research and build them for you so your ads team stops begging for fresh creative and starts scaling what already works.</p>
       <a href="ad-services.html" class="btn btn-outline-navy btn-sm">Learn More</a>
     </div>
-  </div>
-</section>
-
-<!-- ============================== CASE STUDIES ============================== -->
-<section class="section-pad bg-navy" id="case-studies" aria-labelledby="case-studies-title">
-  <div class="container">
-    <div class="section-head center reveal">
-      <p class="results-kicker">YouTube case studies</p>
-      <h2 class="h-section results-title" id="case-studies-title">What changed for our clients</h2>
-      <p class="results-intro">Three ways we helped experts turn what they know into YouTube videos people can find, watch, and act on.</p>
-    </div>
-
-    <div class="stat-cards youtube-case-studies reveal">
-      <article class="stat-card">
-        <p class="case-context">01 / YouTube growth</p>
-        <h3 class="stat-card-title">Dr. G Reviews Products</h3>
-        <dl>
-          <div><dt>Before</dt><dd>Product advice lived alongside broader health and wellness content.</dd></div>
-          <div><dt>After</dt><dd>A dedicated series of product rankings and comparisons with titles and thumbnails built around specific questions.</dd></div>
-        </dl>
-        <a class="case-example-link" href="https://www.youtube.com/@DrGReviewsProducts">See the YouTube channel <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="stat-card">
-        <p class="case-context">02 / Podcast to YouTube</p>
-        <h3 class="stat-card-title">Heal with Kelly</h3>
-        <dl>
-          <div><dt>Before</dt><dd>Episode packaging led with broad descriptions of the conversation.</dd></div>
-          <div><dt>After</dt><dd>Selected episodes led with one clear idea a new viewer could recognize and want to hear more about.</dd></div>
-        </dl>
-        <figure class="case-example-image">
-          <div class="case-example-crop"><img src="5befo.webp" alt="Earlier and later Heal with Kelly episode thumbnails and their captured view counts." width="900" height="868" loading="lazy" decoding="async"></div>
-          <figcaption>Selected uploads; views at capture.</figcaption>
-        </figure>
-      </article>
-      <article class="stat-card">
-        <p class="case-context">03 / Full-service production</p>
-        <h3 class="stat-card-title">Sex With Emily</h3>
-        <dl>
-          <div><dt>Before</dt><dd>An established podcast with an audience that already knew the show.</dd></div>
-          <div><dt>After</dt><dd>Studio production for the podcast alongside YouTube packaging and scripts designed to introduce Emily to new viewers.</dd></div>
-        </dl>
-        <figure class="case-example-image">
-          <img src="assets/images/photos/sexwemily.webp" alt="A Sex With Emily interview on the JLS-produced set." width="1440" height="797" loading="lazy" decoding="async">
-        </figure>
-      </article>
-    </div>
-
-    <div class="video-story reveal">
-      <p class="video-story-quote">See how Dr. G brings his expertise to a dedicated product-review audience.</p>
-      <div class="yt-embed yt-embed-sm">
-        <div class="yt-facade" data-video="xTdDF1_jkVM" data-title="Dr. G — JLS Video Agency" style="background-image:url('dr g.webp')">
-          <button class="yt-play-btn" aria-label="Play video">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <div class="video-divider" aria-hidden="true">
-      <svg viewBox="0 0 1200 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 25 C150 5, 300 45, 450 25 C600 5, 750 45, 900 25 C1050 5, 1150 40, 1200 25" stroke="rgba(247,243,236,0.3)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-      </svg>
-    </div>
-
-    <div class="video-story video-story--reverse reveal">
-      <p class="video-story-quote">See how Dr. Peter Nakaji explains complex neurosurgery topics in plain language.</p>
-      <div class="yt-embed yt-embed-sm">
-        <div class="yt-facade" data-video="I6WhpV0KQtc" data-title="Dr. Peter Nakaji — JLS Video Agency" style="background-image:url('x.webp')">
-          <button class="yt-play-btn" aria-label="Play video">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <div class="results-scroll-row reveal">
-      <p class="results-scroll-label">Some Before and After Results</p>
-      <div class="results-scroll-inner">
-        <div class="results-scroll-card">
-          <span class="duo-badge">Before</span>
-          <span class="duo-badge duo-badge--after duo-badge--right">After</span>
-          <img src="3before.webp" alt="Before and after results">
-        </div>
-        <div class="results-scroll-card">
-          <span class="duo-badge">Before</span>
-          <span class="duo-badge duo-badge--after duo-badge--right">After</span>
-          <img src="4before.webp" alt="Before and after results">
-        </div>
-        <div class="results-scroll-card results-scroll-card--center-badges">
-          <span class="duo-badge">Before</span>
-          <span class="duo-badge duo-badge--after duo-badge--right">After</span>
-          <img src="4.webp" alt="Before and after results">
-        </div>
-      </div>
-
-      <div class="results-duo-grid">
-        <div class="results-duo-card">
-          <div class="duo-slot">
-            <span class="duo-badge">Before</span>
-            <img src="challenge_before.webp" alt="The core challenge — before">
-          </div>
-          <div class="duo-slot">
-            <span class="duo-badge duo-badge--after">After</span>
-            <img src="challenge_after.webp" alt="The core challenge — after">
-          </div>
-        </div>
-        <div class="results-duo-card">
-          <div class="duo-slot">
-            <span class="duo-badge">Before</span>
-            <img src="ba_before.webp" alt="Results — before">
-          </div>
-          <div class="duo-slot">
-            <span class="duo-badge duo-badge--after">After</span>
-            <img src="ba_after.webp" alt="Results — after">
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="video-cta reveal">
-      <p class="video-cta-headline">Want similar results?</p>
-      <a href="https://calendly.com/jasonleesegal/meet-with-jls-video" class="btn btn-primary">Get In Touch</a>
-    </div>
-
   </div>
 </section>
 
