@@ -2849,3 +2849,26 @@ html { overflow-x: hidden; }
  .jls-video-card-info { padding:6px 6px 7px; }
  .jls-video-proof-actions .btn { min-height:44px; }
 }
+
+/* Use the live site's existing section treatment; keep the video metadata quiet. */
+.jls-video-proof { background:var(--navy); padding-block:clamp(53px,7vw,95px); }
+.jls-video-proof-intro.section-head.center { max-width:46rem; margin:0 auto clamp(27px,4vw,47px); }
+.jls-video-proof-intro h2 { font-family:var(--font-accent); font-size:clamp(2.6rem,5.7vw,5.7rem); line-height:1; letter-spacing:.012em; }
+.jls-video-proof-intro > p:last-child { color:var(--offwhite); }
+.jls-video-row header h3 { font-size:clamp(1.38rem,2.5vw,2.35rem); }
+.jls-video-card { border-color:transparent; border-radius:8px; }
+.jls-video-slot:last-child .jls-video-card { border-color:var(--coral); }
+.jls-video-card-info { padding:8px 9px; }
+.jls-video-meta { color:#343b43; font-size:clamp(.63rem,1.1vw,.8rem); font-variant-numeric:tabular-nums; }
+.jls-video-meta span:first-child { font-weight:650; }
+.jls-video-multiple {
+ display:inline-flex; align-items:center; white-space:nowrap;
+ color:#182839; background:#ff7266; letter-spacing:-.035em;
+ font:800 .79rem/1 system-ui,sans-serif; font-variant-numeric:normal;
+ padding:3px 5px; left:4px; bottom:4px; border-radius:3px;
+}
+.jls-video-footnote { opacity:.87; }
+@media(max-width:720px){
+ .jls-video-proof-intro h2 { font-size:clamp(2.45rem,10vw,3.4rem); }
+ .jls-video-card-info { padding:6px 5px; }
+}
