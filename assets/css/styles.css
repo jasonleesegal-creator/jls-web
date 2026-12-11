@@ -2925,3 +2925,45 @@ html { overflow-x: hidden; }
  .jls-video-meta .jls-video-views { font-size:clamp(.78rem,3.55vw,.96rem); }
  .jls-video-date { font-size:.66rem; }
 }
+
+/* Editorial proof: let the actual thumbnails and numbers do the work. */
+.jls-video-proof { padding-block:clamp(58px,7.7vw,112px); }
+.jls-video-proof .container { width:min(calc(100% - 52px),1120px); }
+.jls-video-proof-intro.section-head.center { margin-bottom:clamp(34px,5vw,66px); }
+.jls-video-proof-intro h2 { font-size:clamp(2.45rem,5.6vw,5rem); }
+.jls-video-proof-grid { column-gap:clamp(28px,5vw,72px); row-gap:clamp(32px,4.8vw,64px); }
+.jls-video-row { border-color:rgba(247,243,236,.18); padding-top:clamp(12px,1.5vw,20px); }
+.jls-video-row header { margin-bottom:clamp(14px,1.65vw,23px); }
+.jls-video-row header h3 { font-size:clamp(1.55rem,2.6vw,2.35rem); }
+.jls-video-pair { gap:clamp(12px,1.55vw,22px); }
+.jls-video-side,.jls-video-slot:last-child .jls-video-side {
+ display:block; color:var(--offwhite); letter-spacing:.055em;
+ margin-bottom:8px; font-size:clamp(1rem,1.55vw,1.24rem);
+}
+.jls-video-side::after { content:none; }
+.jls-video-card,.jls-video-slot:last-child .jls-video-card,
+.jls-video-card:hover,.jls-video-slot:last-child .jls-video-card:hover {
+ border:0; border-radius:0; background:none; overflow:visible;
+}
+.jls-video-frame { border-radius:7px; overflow:hidden; }
+.jls-video-card-info { border:0; padding:8px 0 0; }
+.jls-video-meta { align-items:baseline; justify-content:flex-start; gap:4px 8px; }
+.jls-video-meta .jls-video-views { font-size:clamp(.88rem,1.22vw,1.1rem); font-weight:730; }
+.jls-video-date { color:#c2c9ce; font-size:.72rem; }
+.jls-video-date::before { content:"·"; margin-right:7px; }
+.jls-video-multiple { bottom:6px; left:6px; padding:3px 5px; }
+.jls-video-duration { bottom:6px; right:6px; }
+.jls-video-proof-actions { justify-content:space-between; border-top:1px solid rgba(247,243,236,.18); margin-top:clamp(32px,5vw,62px); padding-top:20px; }
+.jls-video-watch img { width:65px; }
+.jls-video-watch { color:var(--offwhite); }
+@media (max-width:720px) {
+ .jls-video-proof .container { width:calc(100% - 36px); }
+ .jls-video-proof-grid { row-gap:29px; }
+ .jls-video-row header { margin-bottom:14px; }
+ .jls-video-side,.jls-video-slot:last-child .jls-video-side { font-size:clamp(1.02rem,4.5vw,1.22rem); }
+ .jls-video-card-info { padding:7px 0 0; }
+ .jls-video-meta { column-gap:5px; }
+ .jls-video-date { font-size:.65rem; }
+ .jls-video-date::before { margin-right:4px; }
+ .jls-video-proof-actions { gap:16px; }
+}
