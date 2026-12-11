@@ -2872,3 +2872,25 @@ html { overflow-x: hidden; }
  .jls-video-proof-intro h2 { font-size:clamp(2.45rem,10vw,3.4rem); }
  .jls-video-card-info { padding:6px 5px; }
 }
+
+/* The comparison reads before the metrics at every screen width. */
+.jls-video-side {
+ display:flex; align-items:center; gap:8px;
+ margin:0 0 7px; color:var(--offwhite);
+ font:800 clamp(.92rem,1.45vw,1.18rem)/1.15 system-ui,sans-serif;
+ letter-spacing:.065em;
+}
+.jls-video-side::after { content:""; flex:1; border-top:1px solid currentColor; opacity:.36; }
+.jls-video-card-info { padding:10px 11px; }
+.jls-video-meta { display:grid; gap:3px; }
+.jls-video-meta .jls-video-views {
+ color:#182839; font-size:clamp(1rem,1.6vw,1.38rem); font-weight:800; line-height:1.1;
+ letter-spacing:-.025em; white-space:nowrap;
+}
+.jls-video-date { color:#535e68; font-size:.72rem; line-height:1.2; }
+@media(max-width:720px) {
+ .jls-video-side { font-size:clamp(.9rem,3.9vw,1.05rem); margin-bottom:6px; }
+ .jls-video-card-info { padding:7px 8px; }
+ .jls-video-meta .jls-video-views { font-size:clamp(.92rem,4.15vw,1.15rem); }
+ .jls-video-date { font-size:.63rem; }
+}
