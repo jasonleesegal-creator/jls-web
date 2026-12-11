@@ -2894,3 +2894,34 @@ html { overflow-x: hidden; }
  .jls-video-meta .jls-video-views { font-size:clamp(.92rem,4.15vw,1.15rem); }
  .jls-video-date { font-size:.63rem; }
 }
+
+/* Compact player frames and a one-line stat readout. */
+.jls-video-row header { margin-bottom:clamp(12px,1.65vw,21px); }
+.jls-video-side {
+ gap:7px; margin-bottom:7px;
+ font-size:clamp(1.07rem,1.8vw,1.42rem);
+ letter-spacing:.05em;
+}
+.jls-video-slot:first-child .jls-video-side { color:var(--offwhite); }
+.jls-video-slot:last-child .jls-video-side { color:var(--gold); }
+.jls-video-card {
+ border:1px solid #546575; border-radius:4px;
+ background:#101b26; color:var(--offwhite);
+}
+.jls-video-slot:last-child .jls-video-card { border-color:#d99a76; }
+.jls-video-card:hover { border-color:var(--offwhite); }
+.jls-video-slot:last-child .jls-video-card:hover { border-color:var(--gold); }
+.jls-video-card-info { border-top:1px solid #344554; padding:5px 8px; }
+.jls-video-meta {
+ display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between;
+ column-gap:5px; row-gap:2px;
+}
+.jls-video-meta .jls-video-views { color:var(--offwhite); font-size:clamp(.85rem,1.12vw,1.02rem); letter-spacing:-.015em; }
+.jls-video-date { color:#bec9d3; font-size:.72rem; white-space:nowrap; }
+.jls-video-duration,.jls-video-multiple { border-radius:2px; }
+@media(max-width:720px) {
+ .jls-video-side { font-size:clamp(1.05rem,4.9vw,1.34rem); }
+ .jls-video-card-info { padding:5px 6px; }
+ .jls-video-meta .jls-video-views { font-size:clamp(.78rem,3.55vw,.96rem); }
+ .jls-video-date { font-size:.66rem; }
+}
