@@ -22,9 +22,9 @@
 <link rel="preload" as="font" href="assets/fonts/hero-accent.ttf" type="font/truetype" crossorigin>
 <link rel="preload" as="font" href="assets/fonts/headers.ttf" type="font/truetype" crossorigin>
 <link rel="preload" as="font" href="assets/fonts/anton.woff2" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/images/photos/hero2.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/images/photos/hero2.webp" media="not all and (max-width: 600px)" type="image/webp">
 <link rel="preconnect" href="https://i.ytimg.com" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=1784310978">
+<link rel="stylesheet" href="assets/css/styles.css?v=mobile-hero-20261214">
 </head>
 <body>
 
@@ -51,9 +51,12 @@
 </header>
 
 <!-- ============================== HERO ============================== -->
-<section class="hero">
+<section class="hero homepage-hero">
   <div class="hero-media">
-    <img src="assets/images/photos/hero2.webp" alt="Cinematic JLS Video Agency podcast set with two hosts" fetchpriority="high" decoding="async">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/images/photos/hero-mobile.webp">
+      <img src="assets/images/photos/hero2.webp" alt="Cinematic JLS Video Agency podcast set with two hosts" fetchpriority="high" decoding="async">
+    </picture>
   </div>
   <div class="container hero-content">
     <h1 class="h-display reveal" style="transition-delay:0.1s">Content With The<br>Soul Of <span class="is-italic" style="color:#F2C14E">Cinema</span></h1>
